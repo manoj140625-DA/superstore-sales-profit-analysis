@@ -19,7 +19,6 @@ This project analyzes Superstore sales, profit, customer segments, product categ
 ## 🛠️ Tools & Technologies
 - MySQL (MySQL Workbench)
 - Power BI
-- Power Query & DAX
 
 ## 🗄️ Dataset
 
