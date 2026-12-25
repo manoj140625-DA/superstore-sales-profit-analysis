@@ -1,11 +1,4 @@
-create database store_analytics;
 use store_analytics;
-
--- ==========================================================
--- PROJECT : Superstore Sales & Profit Analysis
--- TOOL    : MySQL
--- TABLES  : orders, customers, products, returns, regional_managers
--- ==========================================================
 
 
 -- 1. Overall KPIs (sales, profit, orders, margin)
