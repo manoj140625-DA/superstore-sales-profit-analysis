@@ -1,5 +1,5 @@
 # superstore-sales-profit-analysis
-![Dashboard](Superstore_Dashboard.png)
+
 SQL project using MySQL to analyze sales, profit, customer behavior, product performance, return rates, and shipping trends.
 
 
@@ -96,3 +96,5 @@ This project analyzes Superstore sales, profit, customer segments, product categ
 
 ## 👨‍💻 Author
 Aspiring Data Analyst
+
+![Dashboard](Superstore_Dashboard.png)
