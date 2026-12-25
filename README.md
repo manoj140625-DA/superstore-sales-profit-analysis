@@ -94,7 +94,5 @@ This project analyzes Superstore sales, profit, customer segments, product categ
 - Review pricing and supplier cost for loss-making products
 - Focus promotions on high-margin Technology products
 
-## 👨‍💻 Author
-Aspiring Data Analyst
 
 ![Dashboard](Superstore_Dashboard.png)
